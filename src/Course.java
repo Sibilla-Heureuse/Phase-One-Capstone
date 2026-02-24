@@ -4,7 +4,7 @@ import java.util.List;
 public class Course {
     private String title;
     private int credits;
-    private List<Student > roaster = new ArrayList<>();
+    private List<Student > roaster = new ArrayList<>();// here we were trying to maintain a roaster.....done
 
 
     public Course(String title, int credits){

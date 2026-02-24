@@ -4,7 +4,7 @@ public class Student extends Person {
     private String studentID;
     private double GPA;
     private String department;
-    private Map<Course, Double> courses = new HashMap<>();
+    private Map<Course, Double> courses = new HashMap<>();// to track courses and their respective grades....done
 
     public Student(String name, String email, String studentID, String department ){
         super(name, email);
