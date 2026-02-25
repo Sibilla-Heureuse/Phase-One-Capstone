@@ -10,7 +10,7 @@ public class Student extends Person {
         super(name, email);
         this.studentID = studentID;
         this.department = department;
-        this.GPA = GPA;
+        this.GPA = 0.0;
     }
 
     public String getStudentID() {
@@ -41,8 +41,16 @@ public class Student extends Person {
         return courses;
     }
 
-    @Override
+    public void calculateGPA() {
+        if (courses.isEmpty()) return;  //new way, return on this so
+        double total = 0.0;
+        for (double grade : courses.values()) {
+            total += grade;
+        }
+        this.GPA = total / courses.size();
+    }
 
+    @Override
     public void displayInfo(){
         System.out.println("Student: " + getName() + ", ID: " + studentID + ", Dept: " + department + ", GPA: " + GPA);
 
